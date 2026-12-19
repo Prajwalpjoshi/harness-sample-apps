@@ -1,1 +1,1 @@
-tech - meetuo
+tech - meetup
