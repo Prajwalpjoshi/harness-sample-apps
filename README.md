@@ -1,1 +1,1 @@
-tech - meetup
+tech - meetup - 2026
